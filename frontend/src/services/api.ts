@@ -12,7 +12,7 @@ import type {
   WishlistItem,
 } from '../types';
 
-const API_BASE = '/api';
+const API_BASE = 'https://bookloop-backend-u90h.onrender.com/api';
 
 function getToken(): string | null {
   return localStorage.getItem('bookloop_token');
